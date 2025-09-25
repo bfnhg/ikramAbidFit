@@ -12,12 +12,12 @@ const Navigation = () => {
   const navItems = [
     { name: 'Accueil', href: '/', anchor: '#home' },
     { name: 'À propos', href: '/', anchor: '#about' },
-    { name: 'Plan d\'entraînement', href: '/services', anchor: '#services',
+    { name: 'plan d\'entraînement', href: '/services', anchor: '#services',
        subItems: [
       { name: 'Gold', href: '/services/gold' },
       { name: 'Platinum', href: '/services/platinum' },
       { name: 'Diamond', href: '/services/diamond' },
-      { name: 'Promo 3 mois', href: '/services/promo' },
+      { name: 'Promo', href: '/services/promo' },
     ]},
     { name: 'Témoignages', href: '/', anchor: '#testimonials' },
     { name: 'Contact', href: '/', anchor: '#contact' },
@@ -59,7 +59,7 @@ const Navigation = () => {
             <Link to="/" className="flex items-center space-x-2">
               <Dumbbell className="h-8 w-8 text-baby-pink-500" />
               <span className="text-baby-pink-800 font-bold text-xl">Ikram Abid</span>
-              <span className="text-baby-pink-800 font-bold text-xl">0,0001&gt;0</span>
+              {/* <span className="text-baby-pink-800 font-bold text-xl">0,0001&gt;0</span> */}
             </Link>
           </motion.div>
 

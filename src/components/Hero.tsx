@@ -57,8 +57,9 @@ const Hero = () => {
                 Libérez votre potentiel
               </span>
             </motion.h1>
-            <p className="text-sm md:text-base text-baby-pink-600/80 mt-2">Avec Ikram Abide 0,00001{'>'}0</p>
+            {/* <p className="text-sm md:text-base text-baby-pink-600/80 mt-2">Avec Ikram Abide 0,00001{'>'}0</p> */}
 
+{/* <p className="text-sm md:text-base text-baby-pink-600/80 mt-2">Avec Ikram Abide</p> */}
             {/* Subtitle - Description de lui */}
             <motion.p
               initial={{ opacity: 0, y: 30 }}
